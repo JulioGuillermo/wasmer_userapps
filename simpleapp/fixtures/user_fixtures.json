@@ -1,0 +1,82 @@
+[
+  {
+    "model": "simpleapp.user",
+    "pk": "u_A01B2C3D4E5F",
+    "fields": {
+      "username": "alice_smith",
+      "plan": "HOB"
+    }
+  },
+  {
+    "model": "simpleapp.user",
+    "pk": "u_F6E5D4C3B2A1",
+    "fields": {
+      "username": "bob_jenkins",
+      "plan": "PRO"
+    }
+  },
+  {
+    "model": "simpleapp.user",
+    "pk": "u_9876543210AB",
+    "fields": {
+      "username": "charlie_test",
+      "plan": "HOB"
+    }
+  },
+  {
+    "model": "simpleapp.user",
+    "pk": "u_D4V1D5T6A7C8",
+    "fields": {
+      "username": "david_dev",
+      "plan": "PRO"
+    }
+  },
+  {
+    "model": "simpleapp.user",
+    "pk": "u_E9V0A1T2E3S4",
+    "fields": {
+      "username": "eva_tester",
+      "plan": "HOB"
+    }
+  },
+  {
+    "model": "simpleapp.user",
+    "pk": "u_F5R6A7N8K9B0",
+    "fields": {
+      "username": "frank_boss",
+      "plan": "PRO"
+    }
+  },
+  {
+    "model": "simpleapp.user",
+    "pk": "u_G1R2A3C4E5U6",
+    "fields": {
+      "username": "grace_user",
+      "plan": "HOB"
+    }
+  },
+  {
+    "model": "simpleapp.user",
+    "pk": "u_H7E8N9R0Y1S2",
+    "fields": {
+      "username": "henry_sys",
+      "plan": "PRO"
+    }
+  },
+  {
+    "model": "simpleapp.user",
+    "pk": "u_I3V4Y5A6P7P8",
+    "fields": {
+      "username": "ivy_app",
+      "plan": "HOB"
+    }
+  },
+  {
+    "model": "simpleapp.user",
+    "pk": "u_J9A0C1K2L3E4",
+    "fields": {
+      "username": "jack_lead",
+      "plan": "PRO"
+    }
+  }
+]

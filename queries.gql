@@ -1,0 +1,74 @@
+# https://localhost:8000/graphql
+query allUser {
+    allUsers {
+        id
+        plan
+        username
+    }
+}
+
+query getUser {
+    getUser(id: "u_9876543210AB") {
+        id
+        plan
+        username
+    }
+}
+
+mutation upgradeAccount {
+    upgradeAccount(id: "u_9876543210AB") {
+        success
+        message
+        user {
+            id
+            username
+            plan
+        }
+    }
+}
+
+mutation downgradeAccount {
+    downgradeAccount(id: "u_9876543210AB") {
+        success
+        message
+        user {
+            id
+            username
+            plan
+        }
+    }
+}
+
+query allApp {
+    allApps {
+        id
+        owner {
+            username
+        }
+        active
+    }
+}
+
+query getApp {
+    getApp(id: "app_I9J0K1L2") {
+        id
+        owner {
+            username
+        }
+        active
+    }
+}
+
+mutation toggleApp {
+    toggleApp(id: "app_I9J0K1L2") {
+        success
+        message
+        deployedApp {
+            id
+            owner {
+                username
+            }
+            active
+        }
+    }
+}

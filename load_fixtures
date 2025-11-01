@@ -1,0 +1,4 @@
+#!/bin/bash
+
+python manage.py loaddata simpleapp/fixtures/user_fixtures.json
+python manage.py loaddata simpleapp/fixtures/app_fixtures.json
